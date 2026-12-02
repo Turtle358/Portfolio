@@ -10,193 +10,200 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#home" aria-label="Luke Georgeson, home">
-        <span class="brand-mark" aria-hidden="true">LG</span>
-        <span class="brand-name">Luke Georgeson<span class="brand-dot">.</span></span>
-      </a>
-      <input class="nav-toggle sr-only" type="checkbox" id="nav-toggle">
-      <label class="menu-toggle" for="nav-toggle">
-        <span class="menu-icon" aria-hidden="true"></span>
-        <span class="sr-only">Toggle navigation</span>
-      </label>
-      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
-      </nav>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#home" aria-label="Luke Georgeson, home">
+      <span class="brand-mark" aria-hidden="true">LG</span>
+      <span class="brand-name">Luke Georgeson<span class="brand-dot">.</span></span>
+    </a>
+    <input class="nav-toggle sr-only" type="checkbox" id="nav-toggle" aria-controls="primary-nav" aria-label="Toggle navigation">
+    <label class="menu-toggle" for="nav-toggle" aria-hidden="true">
+      <span class="menu-icon" aria-hidden="true"></span>
+      <span class="sr-only">Toggle navigation</span>
+    </label>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero section" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE · CYBER SECURITY</p>
+        <h1>Building useful software.<br><span class="accent-text">Thinking about security.</span></h1>
+        <p class="hero-intro">I'm Luke, a Computer Science student specialising in Cyber Security at City St George’s, University of London. I enjoy turning ideas into practical applications, exploring how systems work, and making them more reliable and secure.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="mailto:lukehjgeorgeson@gmail.com">Contact me <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-links" aria-label="External profiles">
+          <a href="https://github.com/Turtle358">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/luke-georgeson-855837280/" >LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="Portfolio introduction">
+        <div class="panel-topline"><span>PROFILE / 001</span><span class="panel-indicator">AVAILABLE FOR OPPORTUNITIES</span></div>
+        <div class="panel-monogram" aria-hidden="true">LG<span>.</span></div>
+        <div class="panel-bottom">
+          <div><span class="panel-label">FOCUS</span><strong>Software engineering<br>& cyber security</strong></div>
+          <div><span class="panel-label">BASED IN</span><strong>London, UK</strong></div>
+        </div>
+        <div class="panel-decoration" aria-hidden="true"></div>
+      </aside>
     </div>
-  </header>
+    <div class="container hero-foot"><span>SELECTED WORK & EXPERIENCE</span><span>SCROLL TO EXPLORE ↓</span></div>
+  </section>
 
-  <main id="main">
-    <section class="hero section" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE · CYBER SECURITY</p>
-          <h1>Building useful software.<br><span class="accent-text">Thinking about security.</span></h1>
-          <p class="hero-intro">I'm Luke, a Computer Science student specialising in Cyber Security at City St George’s, University of London. I enjoy turning ideas into practical applications, exploring how systems work, and making them more reliable and secure.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
-            <a class="button button-secondary" href="mailto:lukehjgeorgeson@gmail.com">Contact me <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="hero-links" aria-label="External profiles">
-            <a href="https://github.com/Turtle358">GitHub <span aria-hidden="true">↗</span></a>
-            <a href="https://www.linkedin.com/in/luke-georgeson-855837280/" >LinkedIn <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <aside class="hero-panel" aria-label="Portfolio introduction">
-          <div class="panel-topline"><span>PROFILE / 001</span><span class="panel-indicator">AVAILABLE FOR OPPORTUNITIES</span></div>
-          <div class="panel-monogram" aria-hidden="true">LG<span>.</span></div>
-          <div class="panel-bottom">
-            <div><span class="panel-label">FOCUS</span><strong>Software engineering<br>& cyber security</strong></div>
-            <div><span class="panel-label">BASED IN</span><strong>London, UK</strong></div>
-          </div>
-          <div class="panel-decoration" aria-hidden="true"></div>
-        </aside>
+  <section class="section about-section" id="about">
+    <div class="container two-column">
+      <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2>Curiosity that<br>turns into <span class="accent-text">projects.</span></h2>
       </div>
-      <div class="container hero-foot"><span>SELECTED WORK & EXPERIENCE</span><span>SCROLL TO EXPLORE ↓</span></div>
-    </section>
-
-    <section class="section about-section" id="about">
-      <div class="container two-column">
-        <div class="section-heading">
-          <p class="eyebrow">01 / ABOUT</p>
-          <h2>Curiosity that<br>turns into <span class="accent-text">projects.</span></h2>
-        </div>
-        <div class="about-copy">
-          <p class="lead">I’m interested in the details behind the technology we rely on, from how an application communicates with external services to how vulnerabilities can be identified and addressed.</p>
-          <p>Alongside my studies, I build and maintain personal projects, experiment with new technologies and develop my practical security skills. My work spans Android development, API integrations, machine learning and web security.</p>
-          <div class="about-facts">
-            <div><span class="fact-value">MSci</span><span class="fact-label">Computer Science with Cyber Security</span></div>
-            <div><span class="fact-value">City</span><span class="fact-label">St George’s, University of London</span></div>
-            <div><span class="fact-value">2024 - Present</span><span class="fact-label">Undergraduate study</span></div>
-          </div>
+      <div class="about-copy">
+        <p class="lead">I’m interested in the details behind the technology we rely on, from how an application communicates with external services to how vulnerabilities can be identified and addressed.</p>
+        <p>Alongside my studies, I build and maintain personal projects, experiment with new technologies and develop my practical security skills. My work spans Android development, API integrations, machine learning and web security.</p>
+        <div class="about-facts">
+          <div><span class="fact-value">MSci</span><span class="fact-label">Computer Science with Cyber Security</span></div>
+          <div><span class="fact-value">City</span><span class="fact-label">St George’s, University of London</span></div>
+          <div><span class="fact-value">2024 - Present</span><span class="fact-label">Undergraduate study</span></div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section projects-section" id="projects">
-      <div class="container">
-        <div class="section-title-row">
-          <div><p class="eyebrow">02 / SELECTED WORK</p><h2>Projects<span class="accent-text">.</span></h2></div>
-          <p class="section-aside">A selection of things I've built, contributed to and learned from.</p>
-        </div>
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-title-row">
+        <div><p class="eyebrow">02 / SELECTED WORK</p><h2>Projects<span class="accent-text">.</span></h2></div>
+        <p class="section-aside">A selection of things I've built, contributed to and learned from.</p>
+      </div>
 
-        <article class="project-card project-featured">
-          <div class="project-visual callingpoint-visual">
-            <div class="mock-app">
-              <div class="mock-app-head"><span class="mock-logo">CallingPoint</span></div>
-              <div class="mock-greeting">Trains Departing</div>
-              <div class="mock-station">London Victoria</div>
-              <div class="mock-departure"><div><b>Brighton</b><small>Southern · On time</small></div><strong>10:02</strong><span>Platform 8</span></div>
-              <div class="mock-departure"><div><b>Eastbourne</b><small>Southern · Delayed</small></div><strong>10:09</strong><span>Platform 4</span></div>
-              <div class="mock-tabbar"><i></i><i></i><i></i><i></i></div>
+      <article class="project-card project-featured">
+        <div class="project-visual callingpoint-visual">
+          <div class="callingpoint-screens">
+            <div class="phone-frame phone-frame-dark">
+              <img
+                      src="assets/callingpoint-dark.png"
+                      alt="CallingPoint departure board in dark mode"
+              >
             </div>
-            <span class="visual-caption">FLAGSHIP PROJECT / ANDROID</span>
+
+            <div class="phone-frame phone-frame-light">
+              <img
+                      src="assets/callingpoint-light.png"
+                      alt="CallingPoint departure board in light mode"
+              >
+            </div>
+          </div>
+
+          <span class="visual-caption">FLAGSHIP PROJECT / ANDROID</span>
+        </div>
+        <div class="project-content">
+          <div class="project-meta"><span>01 — FEATURED</span><span class="project-status">LIVE PROJECT</span></div>
+          <h3>CallingPoint</h3>
+          <p class="project-subtitle">A better way to keep up with the UK rail network.</p>
+          <p>A native Android transport application bringing live departure information, journey planning and disruption updates together. Built around real-world travel needs, with background tracking, home-screen widgets and map integration.</p>
+          <ul class="tag-list"><li>Java</li><li>Kotlin</li><li>Android</li><li>REST APIs</li><li>Maps</li></ul>
+          <div class="project-links"><a href="https://callingpoint.co.uk/" >Visit CallingPoint <span aria-hidden="true">↗</span></a><a href="https://github.com/Turtle358/CallingPoint" >View source <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project-card project-small">
+          <div class="project-visual phishing-visual">
+            <img
+                    src="assets/phishing-warning.png"
+                    alt="AI phishing detection browser extension displaying a warning about a suspicious website"
+                    class="project-image"
+            >
           </div>
           <div class="project-content">
-            <div class="project-meta"><span>01 — FEATURED</span><span class="project-status">LIVE PROJECT</span></div>
-            <h3>CallingPoint</h3>
-            <p class="project-subtitle">A better way to keep up with the UK rail network.</p>
-            <p>A native Android transport application bringing live departure information, journey planning and disruption updates together. Built around real-world travel needs, with background tracking, home-screen widgets and map integration.</p>
-            <ul class="tag-list"><li>Java</li><li>Kotlin</li><li>Android</li><li>REST APIs</li><li>Maps</li></ul>
-            <div class="project-links"><a href="https://callingpoint.co.uk/" >Visit CallingPoint <span aria-hidden="true">↗</span></a><a href="https://github.com/Turtle358/CallingPoint" >View source <span aria-hidden="true">↗</span></a></div>
+            <div class="project-meta"><span>02 — SECURITY / ML</span></div>
+            <h3>AI Phishing Detection</h3>
+            <p>A neural-network-based phishing URL detector paired with a browser extension. A lightweight API separates the extension from the model's execution.</p>
+            <ul class="tag-list"><li>Python</li><li>Neural networks</li><li>Tensorflow</li><li>Scikit-learn</li><li>JavaScript</li><li>APIs</li></ul>
+            <div class="project-links"><a href="https://github.com/Turtle358/PhishingURLDetector">View source <span aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
-        <div class="project-grid">
-          <article class="project-card project-small">
-            <div class="project-visual phishing-visual">
-              <div class="scan-window">
-                <div class="scan-top"><b>URL CHECK</b></div>
-                <div class="scan-url">http://secure-account-verify.example</div>
-                <div class="scan-result"><span class="warning-symbol">!</span><div><b>Potential threat detected</b><small>Suspicious URL characteristics</small></div></div>
-                <div class="scan-meter"><i></i></div>
-                <small class="scan-foot">LOCAL DEMONSTRATION UI</small>
-              </div>
-            </div>
-            <div class="project-content">
-              <div class="project-meta"><span>02 — SECURITY / ML</span></div>
-              <h3>AI Phishing Detection</h3>
-              <p>A neural-network-based phishing URL detector paired with a browser extension. A lightweight API separates the extension from the model's execution.</p>
-              <ul class="tag-list"><li>Python</li><li>Neural networks</li><li>Tensorflow</li><li>Scikit-learn</li><li>JavaScript</li><li>APIs</li></ul>
-              <div class="project-links"><a href="https://github.com/Turtle358/PhishingURLDetector">View source <span aria-hidden="true">↗</span></a></div>
-            </div>
-          </article>
-
-          <article class="project-card project-small">
-            <div class="project-visual audiobook-visual">
-              <div class="audio-card">
-                <div class="audio-cover"><span>BOOK<br>TO<br>VOICE</span></div>
-                <div class="audio-info"><b>Document to audiobook</b><small>Text-to-speech pipeline</small><div class="waveform" aria-hidden="true"></div></div>
-              </div>
-              <span class="visual-caption">TEAM PROJECT / PERFORMANCE</span>
-            </div>
-            <div class="project-content">
-              <div class="project-meta"><span>03 — MACHINE LEARNING</span></div>
-              <h3>Books to Voice AI</h3>
-              <p>A team-built Python tool that converts text documents into audiobooks using pretrained neural networks. I helped lead development and optimise inference, reducing processing time by 500%.</p>
-              <ul class="tag-list"><li>Python</li><li>Machine learning</li><li>Optimisation</li><li>TKinter</li></ul>
-              <div class="project-links"><a href="https://github.com/Radonchnk/Books-to-Voice-with-AI" >View source <span aria-hidden="true">↗</span></a></div>
-            </div>
-          </article>
-        </div>
-
-        <div class="more-projects">
-          <div><p class="eyebrow">MORE ON GITHUB</p><h3>There’s more where that came from.</h3><p>Explore smaller experiments, utilities and supporting projects in my repositories.</p></div>
-          <a class="button button-secondary" href="https://github.com/Turtle358?tab=repositories" >Browse all repositories <span aria-hidden="true">↗</span></a>
-        </div>
+        <article class="project-card project-small">
+          <div class="project-visual audiobook-visual">
+            <img
+                    src="assets/books-to-voice.png"
+                    alt="Books to Voice AI application interface"
+                    class="project-image"
+            >
+            <span class="visual-caption">TEAM PROJECT / PERFORMANCE</span>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>03 — MACHINE LEARNING</span></div>
+            <h3>Books to Voice AI</h3>
+            <p>A team-built Python tool that converts text documents into audiobooks using pretrained neural networks. I helped lead development and optimise inference, reducing processing time by 500%.</p>
+            <ul class="tag-list"><li>Python</li><li>Machine learning</li><li>Optimisation</li><li>TKinter</li></ul>
+            <div class="project-links"><a href="https://github.com/Radonchnk/Books-to-Voice-with-AI" >View source <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
       </div>
-    </section>
 
-    <section class="section experience-section" id="experience">
-      <div class="container two-column">
-        <div class="section-heading"><p class="eyebrow">03 / EXPERIENCE</p><h2>Learning by<br><span class="accent-text">doing.</span></h2></div>
-        <div class="timeline">
-          <article class="timeline-item"><div class="timeline-date">APR 2026 — PRESENT</div><div><h3>Student Cyber Consultant</h3><p class="timeline-org">CyberPath · National Cyber Resilience Network</p><p>Carried out First Step Web Assessments for client organisations, reviewed Microsoft 365 security against benchmark guidance, and worked in teams to communicate technical risks and recommendations.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">APR 2025 — JUL 2025</div><div><h3>AI & LLM Learning Tool Research</h3><p class="timeline-org">City St George’s, University of London</p><p>Explored prompt-engineering techniques, evaluated large language model outputs and documented findings for a report on the potential of LLMs in higher education.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">SEP 2022 — JUN 2024</div><div><h3>Student IT Support Technician</h3><p class="timeline-org">Heathfield Community College</p><p>Supported the rollout of Apple devices to more than 300 students and assisted with implementing a mobile device management solution for college devices.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">NOV 2025</div><div><h3>Network Security Course</h3><p class="timeline-org">The Open University</p><p>Completed an intensive online course covering network security principles, encryption and secure communications.</p></div></article>
-        </div>
+      <div class="more-projects">
+        <div><p class="eyebrow">MORE ON GITHUB</p><h3>There’s more where that came from.</h3><p>Explore smaller experiments, utilities and supporting projects in my repositories.</p></div>
+        <a class="button button-secondary" href="https://github.com/Turtle358?tab=repositories" >Browse all repositories <span aria-hidden="true">↗</span></a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section skills-section" id="skills">
-      <div class="container">
-        <div class="section-title-row"><div><p class="eyebrow">04 / TOOLKIT</p><h2>Technical skills<span class="accent-text">.</span></h2></div><p class="section-aside">Technologies I've used across my studies, work and personal projects.</p></div>
-        <div class="skills-grid">
-          <div class="skill-group"><span class="skill-number">01</span><h3>Languages</h3><ul><li>Java</li><li>Python</li><li>JavaScript</li><li>C++</li><li>SQL</li></ul></div>
-          <div class="skill-group"><span class="skill-number">02</span><h3>Development</h3><ul><li>Android development</li><li>REST APIs</li><li>WebSockets</li><li>Git & GitHub</li><li>Object-oriented design</li></ul></div>
-          <div class="skill-group"><span class="skill-number">03</span><h3>Security & systems</h3><ul><li>Web security assessment</li><li>Network security</li><li>Microsoft 365 security</li><li>Linux / Unix</li><li>Windows</li></ul></div>
-          <div class="skill-group"><span class="skill-number">04</span><h3>Platforms</h3><ul><li>Google Cloud Platform</li><li>Microsoft Azure</li><li>Android</li><li>Firefox extensions</li><li>Machine learning</li></ul></div>
-        </div>
+  <section class="section experience-section" id="experience">
+    <div class="container two-column">
+      <div class="section-heading"><p class="eyebrow">03 / EXPERIENCE</p><h2>Learning by<br><span class="accent-text">doing.</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-date">APR 2026 — PRESENT</div><div><h3>Student Cyber Consultant</h3><p class="timeline-org">CyberPath · National Cyber Resilience Network</p><p>Carried out First Step Web Assessments for client organisations, reviewed Microsoft 365 security against benchmark guidance, and worked in teams to communicate technical risks and recommendations.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">APR 2025 — JUL 2025</div><div><h3>AI & LLM Learning Tool Research</h3><p class="timeline-org">City St George’s, University of London</p><p>Explored prompt-engineering techniques, evaluated large language model outputs and documented findings for a report on the potential of LLMs in higher education.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">SEP 2022 — JUN 2024</div><div><h3>Student IT Support Technician</h3><p class="timeline-org">Heathfield Community College</p><p>Supported the rollout of Apple devices to more than 300 students and assisted with implementing a mobile device management solution for college devices.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">NOV 2025</div><div><h3>Network Security Course</h3><p class="timeline-org">The Open University</p><p>Completed an intensive online course covering network security principles, encryption and secure communications.</p></div></article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="contact-section section" id="contact">
-      <div class="container contact-inner">
-        <p class="eyebrow">05 / CONTACT</p>
-        <h2>Have a project or<br>opportunity in mind<span class="accent-text">?</span></h2>
-        <p class="contact-copy">I'm always happy to talk about software, security, interesting projects and opportunities to learn.</p>
-        <a class="button button-primary contact-button" href="mailto:lukehjgeorgeson@gmail.com">lukehjgeorgeson@gmail.com <span aria-hidden="true">↗</span></a>
-        <div class="contact-socials">
-          <a href="https://github.com/Turtle358">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/luke-georgeson-855837280/">LinkedIn ↗</a>
-        </div>
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-title-row"><div><p class="eyebrow">04 / TOOLKIT</p><h2>Technical skills<span class="accent-text">.</span></h2></div><p class="section-aside">Technologies I've used across my studies, work and personal projects.</p></div>
+      <div class="skills-grid">
+        <div class="skill-group"><span class="skill-number">01</span><h3>Languages</h3><ul><li>Java</li><li>Python</li><li>JavaScript</li><li>C++</li><li>SQL</li></ul></div>
+        <div class="skill-group"><span class="skill-number">02</span><h3>Development</h3><ul><li>Android development</li><li>REST APIs</li><li>WebSockets</li><li>Git & GitHub</li><li>Object-oriented design</li></ul></div>
+        <div class="skill-group"><span class="skill-number">03</span><h3>Security & systems</h3><ul><li>Web security assessment</li><li>Network security</li><li>Microsoft 365 security</li><li>Linux / Unix</li><li>Windows</li></ul></div>
+        <div class="skill-group"><span class="skill-number">04</span><h3>Platforms</h3><ul><li>Google Cloud Platform</li><li>Microsoft Azure</li><li>Android</li><li>Firefox extensions</li><li>Machine learning</li></ul></div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a class="brand" href="#home">
-        <span class="brand-mark" aria-hidden="true">LG</span>
-        <span class="brand-name">Luke Georgeson<span class="brand-dot">.</span>
+  <section class="contact-section section" id="contact">
+    <div class="container contact-inner">
+      <p class="eyebrow">05 / CONTACT</p>
+      <h2>Have a project or<br>opportunity in mind<span class="accent-text">?</span></h2>
+      <p class="contact-copy">I'm always happy to talk about software, security, interesting projects and opportunities to learn.</p>
+      <a class="button button-primary contact-button" href="mailto:lukehjgeorgeson@gmail.com">lukehjgeorgeson@gmail.com <span aria-hidden="true">↗</span></a>
+      <div class="contact-socials">
+        <a href="https://github.com/Turtle358">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/luke-georgeson-855837280/">LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a class="brand" href="#home">
+      <span class="brand-mark" aria-hidden="true">LG</span>
+      <span class="brand-name">Luke Georgeson<span class="brand-dot">.</span>
         </span></a><span>Designed & built with care.</span><span>© 2026 Luke Georgeson</span></div></footer>
 </body>
 </html>
