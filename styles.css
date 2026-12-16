@@ -576,6 +576,77 @@ h1 {
   border-radius: 28px;
 }
 
+/* Recipebook screenshots */
+
+.recipebook-visual {
+  min-height: 520px;
+  background: #22243b;
+}
+
+.recipebook-browser {
+  position: absolute;
+  left: 4%;
+  top: 24%;
+  width: 74%;
+  overflow: hidden;
+  border: 1px solid #454657;
+  border-radius: 13px;
+  background: #171820;
+  box-shadow: 0 20px 45px #0007;
+}
+
+.recipebook-browser-bar {
+  height: 30px;
+  padding: 3px 12px;
+  border-bottom: 1px solid #343542;
+  color: #77798b;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.recipebook-browser img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.recipebook-phone {
+  position: absolute;
+  right: 5%;
+  bottom: 5%;
+  width: 31%;
+  max-width: 215px;
+  padding: 7px;
+  border: 1px solid #515260;
+  border-radius: 32px;
+  background: #30313b;
+  box-shadow: 0 22px 45px #0009;
+}
+
+.recipebook-phone img {
+  display: block;
+  width: 100%;
+  border-radius: 26px;
+}
+
+@media (max-width: 650px) {
+  .project-featured .project-visual.recipebook-visual {
+    min-height: 350px;
+  }
+
+  .recipebook-browser {
+    top: 17%;
+    width: 79%;
+  }
+
+  .recipebook-phone {
+    right: 3%;
+    width: 36%;
+  }
+}
+
 /* --- Mobile --- */
 
 @media (max-width: 650px) {

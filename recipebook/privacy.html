@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="#171820" name="theme-color">
+    <title>Privacy Policy | RecipeBook</title>
+    <link href="./icon.png" rel="icon" type="image/png">
+    <style>
+        :root {
+            color-scheme: dark;
+            --page: #171820;
+            --panel: #22232e;
+            --text: #f1f1f5;
+            --muted: #b4b5c4;
+            --line: #3a3b4c;
+            --accent: #a6a8ff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--page);
+            color: var(--text);
+            font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+
+        a {
+            color: var(--accent);
+            text-underline-offset: .18em;
+        }
+
+        a:hover, a:focus-visible {
+            color: #d2d3ff;
+        }
+
+        .shell {
+            width: min(100% - 2.5rem, 880px);
+            margin-inline: auto;
+        }
+
+        .site-header {
+            border-bottom: 1px solid var(--line);
+        }
+
+        .site-header .shell {
+            display: flex;
+            align-items: center;
+            min-height: 78px;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: .8rem;
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 750;
+            font-size: 1.15rem;
+        }
+
+        .brand img {
+            width: 42px;
+            height: 42px;
+            border-radius: 11px;
+            object-fit: contain;
+        }
+
+        .brand .dot {
+            color: var(--accent);
+        }
+
+        .hero {
+            padding: 4.5rem 0 6.5rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            margin: 0;
+            font-size: clamp(2.5rem, 7vw, 4rem);
+            line-height: 1.15;
+            letter-spacing: -.045em;
+        }
+
+        .hero p {
+            margin: 1rem 0 0;
+            color: #dbdcf7;
+        }
+
+        main {
+            position: relative;
+            margin-top: -3.3rem;
+            padding-bottom: 5rem;
+        }
+
+        .policy {
+            padding: clamp(1.5rem, 5vw, 3rem);
+            border: 1px solid var(--line);
+            border-radius: 28px;
+            background: var(--panel);
+            box-shadow: 0 20px 60px #0003;
+        }
+
+        .lead {
+            font-size: 1.12rem;
+            color: var(--text);
+        }
+
+        section {
+            padding-block: 1.3rem;
+            border-top: 1px solid var(--line);
+        }
+
+        section:first-of-type {
+            margin-top: 1.8rem;
+        }
+
+        h2 {
+            margin: 0 0 .8rem;
+            font-size: 1.4rem;
+            line-height: 1.3;
+        }
+
+        h3 {
+            margin: 1.2rem 0 .35rem;
+            font-size: 1rem;
+        }
+
+        p, ul {
+            margin: .5rem 0 1rem;
+        }
+
+        li + li {
+            margin-top: .4rem;
+        }
+
+        .muted {
+            color: var(--muted);
+        }
+
+        .note {
+            padding: 1.1rem 1.3rem;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: #1b1c27;
+        }
+
+        .site-footer {
+            border-top: 1px solid var(--line);
+            padding: 1.5rem 0 2rem;
+            color: var(--muted);
+        }
+
+        .site-footer .shell {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: .5rem 2rem;
+        }
+
+        @media (prefers-color-scheme: light) {
+            :root {
+                color-scheme: light;
+                --page: #f5f5f8;
+                --panel: #fff;
+                --text: #20212b;
+                --muted: #585a68;
+                --line: #dedfe8;
+                --accent: #2e2a74;
+            }
+
+            a:hover, a:focus-visible {
+                color: #5550b5;
+            }
+
+            .hero {
+                color: #fff;
+            }
+
+            .note {
+                background: #f5f5f8;
+            }
+        }
+    </style>
+</head>
+<body>
+<header class="site-header">
+    <div class="shell">
+        <a aria-label="RecipeBook on Luke Georgeson's portfolio" class="brand" href="../index.html#recipebook">
+            <img alt="" aria-hidden="true" src="./icon.png">
+            <span>RecipeBook<span class="dot">.</span></span>
+        </a>
+    </div>
+</header>
+
+<div class="hero">
+    <div class="shell">
+        <h1>Privacy Policy</h1>
+        <p>Effective date: 16 December 2026</p>
+    </div>
+</div>
+
+<main class="shell">
+    <article class="policy">
+        <p class="lead">RecipeBook is a self-hosted recipe app. You choose the server it connects to, or you can run the
+            server yourself using the project on GitHub. Luke Georgeson, the developer, does not provide a central
+            recipe server or receive your account and recipe data through normal use of the app.</p>
+        <p class="muted">This notice explains how the supplied app and website work. The operator of the server you
+            choose decides how that server is hosted, who can access it, and how its data and logs are retained. If
+            someone else operates your server, ask them about their privacy practices.</p>
+
+        <section aria-labelledby="scope">
+            <h2 id="scope">1. Who is responsible for the data?</h2>
+            <p>For data stored on a RecipeBook server, the person or organisation operating that server is responsible
+                for its configuration, access, backups, hosting providers and retention. Luke Georgeson develops the
+                software but does not operate a recipe server for other users.</p>
+            <p>If you operate a server for other people, you should give them your own privacy information covering your
+                actual setup. This page cannot describe every independent server.</p>
+        </section>
+
+        <section aria-labelledby="information">
+            <h2 id="information">2. Information used by RecipeBook</h2>
+            <h3>On your device</h3>
+            <p>The Android app stores the server address you enter, a sign-in token, and local copies of recipes and
+                photos so you can use the app offline. When connected and signed in, it can sync changes with that
+                server in the background. The app does not send this information to a central RecipeBook service.</p>
+            <h3>On the server you choose</h3>
+            <p>The server uses usernames and password hashes to manage accounts. It also stores authentication records,
+                recipes, recipe changes and uploaded photos. The supplied website uses a session cookie to keep users
+                signed in. The server operator may also have web server, tunnel or hosting logs containing technical
+                information such as IP addresses and request times.</p>
+            <p>Recipes are a shared collection on each server: people with accounts on the same server can access the
+                shared recipes and photos. Avoid adding personal information to recipes unless you want it available to
+                those users.</p>
+        </section>
+
+        <section aria-labelledby="purposes">
+            <h2 id="purposes">3. Why this information is used</h2>
+            <p>Account details are used to sign users in and control account access. Recipe text, tags and photos are
+                used to display, edit and sync the shared collection. Local copies support offline access. A server
+                operator may use technical logs to keep their server working and secure.</p>
+            <p>The server operator must determine and explain any lawful basis that applies to their own processing. If
+                you contact the developer by email, your email address and message are used to respond to your enquiry;
+                this is separate from your RecipeBook server account. The developer relies on legitimate interests in
+                responding to support enquiries.</p>
+        </section>
+
+        <section aria-labelledby="services">
+            <h2 id="services">4. Other services and websites</h2>
+            <ul>
+                <li><strong>Hosting and tunnels:</strong> A server operator may use Cloudflare Tunnel or another
+                    provider to make their server available over the internet. The app does not require Cloudflare; the
+                    provider depends on the server you choose.
+                </li>
+                <li><strong>Recipe links:</strong> If you use the app's Import link feature, your device requests the
+                    public recipe page you entered. That website may receive your IP address and technical request
+                    details. Your RecipeBook sign-in token is not sent to the recipe website.
+                </li>
+                <li><strong>Payments:</strong> RecipeBook is free and has no in-app purchases. It does not ask for card
+                    or bank details. A server operator may separately pay their own hosting provider.
+                </li>
+            </ul>
+            <p>The supplied app does not include advertising or analytics SDKs. This privacy page loads no third-party
+                JavaScript. The website hosting this page may record ordinary access logs, such as IP addresses and
+                request times, according to its hosting settings.</p>
+        </section>
+
+        <section aria-labelledby="retention">
+            <h2 id="retention">5. Storage, removal and retention</h2>
+            <p>The server operator decides how long to keep its database, photos, backups and access logs. Deleting a
+                recipe removes it from the active shared collection; backups or change history may have different
+                retention periods set by the operator.</p>
+            <p>When an administrator permanently removes an account through the supplied software, its username and
+                password hash are replaced, access is revoked, and the account is marked as removed. Its internal record
+                remains so shared recipes can keep their references. Removing an account does not automatically erase
+                shared recipes, photos, server backups or logs.</p>
+            <p>You can sign out or remove the app from your device to stop using its local copy. Contact your server
+                operator about deletion or retention of server-side data.</p>
+        </section>
+
+        <section aria-labelledby="rights">
+            <h2 id="rights">6. Your choices and rights</h2>
+            <p>You can change your password in the app or website. If an administrator manages your account, contact
+                that administrator to ask about access, correction, disabling or removal. For requests concerning data
+                on a server, contact its operator; the app developer cannot access or delete data held by an independent
+                server.</p>
+            <p>Where data protection law applies, you may have rights to access, correct, erase or restrict the use of
+                personal information, and to object to some uses. These rights depend on the circumstances. In the UK
+                you can also raise a concern with the <a href="https://ico.org.uk/make-a-complaint/">Information
+                    Commissioner's Office</a>.</p>
+        </section>
+
+        <section aria-labelledby="children">
+            <h2 id="children">7. Children</h2>
+            <p>RecipeBook is not designed specifically for children under 13. The operator of each server controls who
+                may receive an account. If you believe a child has provided information to a server, contact that
+                server's operator.</p>
+        </section>
+
+        <section aria-labelledby="changes">
+            <h2 id="changes">8. Changes to this policy</h2>
+            <p>We may update this notice when the supplied app or website changes. The effective date above will show
+                when it was last updated. Operators of independent servers should keep their own privacy information
+                current.</p>
+        </section>
+
+        <section aria-labelledby="contact">
+            <h2 id="contact">9. Contact</h2>
+            <div class="note">
+                <p>For questions about the RecipeBook software or this notice, contact Luke Georgeson at <a
+                        href="mailto:callingpoint@outlook.com">callingpoint@outlook.com</a>. Please do not email your
+                    password.</p>
+                <p>For questions about an account, recipe or photo on a particular server, contact that server's
+                    operator. Support emails sent to the developer are kept only as long as needed to handle the
+                    enquiry, subject to the email provider's retention and backup settings.</p>
+            </div>
+        </section>
+    </article>
+</main>
+
+<footer class="site-footer">
+    <div class="shell">
+        <span>&copy; 2026 Luke Georgeson · RecipeBook</span>
+        <a href="https://lukegeorgeson.co.uk/">Luke Georgeson</a>
+    </div>
+</footer>
+</body>
+</html>
